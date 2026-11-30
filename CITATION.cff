@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article."
+title: "From Hot Spots to Patrol: code and data"
+authors:
+  - family-names: Richardson
+    given-names: Hailey N.
+    affiliation: "Laboratory for Location Science, Department of Geography and the Environment, The University of Alabama"
+  - family-names: Curtin
+    given-names: Kevin M.
+    affiliation: "Laboratory for Location Science, Department of Geography and the Environment, The University of Alabama"
+license: MIT
+repository-code: "https://github.com/HaileysAtlas/hotspot-patrol-optimization"
+date-released: 2026-11-30
+preferred-citation:
+  type: article
+  title: "From Hot Spots to Patrol: Optimizing Drug Enforcement Resource Allocation"
+  authors:
+    - family-names: Richardson
+      given-names: Hailey N.
+    - family-names: Curtin
+      given-names: Kevin M.
+  status: submitted

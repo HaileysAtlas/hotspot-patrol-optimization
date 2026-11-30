@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+geopandas
+shapely
+networkx
+matplotlib
+openpyxl
+pyarrow
+gurobipy   # Gurobi license required for the optimization models
